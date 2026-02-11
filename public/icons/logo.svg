@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 35 35" fill="none">
+  <!-- Outer circle - represents trust and completeness -->
+  <circle cx="17.5" cy="17.5" r="15.5" fill="url(#navyGradient)" stroke="url(#goldStroke)" stroke-width="1.5"/>
+  
+  <!-- Inner decorative ring -->
+  <circle cx="17.5" cy="17.5" r="12" fill="none" stroke="url(#goldStroke)" stroke-width="0.5" opacity="0.4"/>
+  
+  <!-- Stylized 'A' monogram - elegant serif style -->
+  <path d="M17.5 7L25 27H21.5L19.5 22H15.5L13.5 27H10L17.5 7Z" fill="url(#goldGradient)"/>
+  <path d="M16 18.5H19L17.5 13.5L16 18.5Z" fill="url(#navyGradient)"/>
+  
+  <!-- Small decorative diamond below A -->
+  <path d="M17.5 29L19 27.5L17.5 26L16 27.5Z" fill="url(#goldGradient)"/>
+  
+  <defs>
+    <linearGradient id="navyGradient" x1="17.5" y1="2" x2="17.5" y2="33" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1a365d"/>
+      <stop offset="0.5" stop-color="#2d4a7c"/>
+      <stop offset="1" stop-color="#1a365d"/>
+    </linearGradient>
+    <linearGradient id="goldGradient" x1="10" y1="7" x2="25" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d4af37"/>
+      <stop offset="0.5" stop-color="#f0d875"/>
+      <stop offset="1" stop-color="#c9a227"/>
+    </linearGradient>
+    <linearGradient id="goldStroke" x1="2" y1="2" x2="33" y2="33" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#b8860b"/>
+    </linearGradient>
+  </defs>
+</svg>
